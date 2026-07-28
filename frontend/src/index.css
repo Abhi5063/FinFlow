@@ -1,0 +1,114 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Refined, Editorial UI utilities with Warmth and Color */
+body {
+  @apply bg-[#FDFBF7] text-[#1C1917];
+  font-family: 'Inter', sans-serif;
+}
+
+.dark body {
+  @apply bg-[#1C1917] text-[#FDFBF7];
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Playfair Display', serif;
+  @apply font-medium tracking-tight text-[#0F172A] dark:text-[#F8FAFC];
+}
+
+/* Subtle background tints for section separation */
+.mesh-bg {
+  background-color: #FDFBF7;
+  background-image: 
+    radial-gradient(at 0% 0%, rgba(13, 148, 136, 0.08) 0px, transparent 40%),
+    radial-gradient(at 100% 0%, rgba(245, 158, 11, 0.05) 0px, transparent 40%);
+}
+
+.dark .mesh-bg {
+  background-color: #1C1917;
+  background-image: 
+    radial-gradient(at 0% 0%, rgba(13, 148, 136, 0.15) 0px, transparent 40%),
+    radial-gradient(at 100% 0%, rgba(245, 158, 11, 0.08) 0px, transparent 40%);
+}
+
+/* Clean, sharp edges with refined surfaces */
+.glass-card {
+  @apply bg-[#FFFFFF];
+  box-shadow: 0 4px 20px rgba(0,0,0,0.03);
+  border: 1px solid rgba(0,0,0,0.04);
+  border-radius: 8px;
+}
+
+.dark .glass-card {
+  @apply bg-[#292524];
+  box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+  border: 1px solid rgba(255,255,255,0.05);
+}
+
+.glass-nav {
+  @apply bg-[#FDFBF7]/80;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.dark .glass-nav {
+  @apply bg-[#1C1917]/80;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.neumorphic-btn {
+  @apply bg-[#F5F5F4] text-[#1C1917] border border-[#E7E5E4];
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+.neumorphic-btn:hover {
+  @apply bg-[#E7E5E4];
+}
+
+.dark .neumorphic-btn {
+  @apply bg-[#292524] text-[#FDFBF7] border border-[#44403C];
+}
+
+.dark .neumorphic-btn:hover {
+  @apply bg-[#44403C];
+}
+
+/* Rich, editorial primary button */
+.pulse-cta {
+  @apply bg-[#0D9488] text-white font-medium px-6 py-3 shadow-md shadow-teal-900/20;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+.pulse-cta:hover {
+  @apply bg-[#0F766E] shadow-lg shadow-teal-900/30 transform -translate-y-0.5;
+}
+
+.dark .pulse-cta {
+  @apply bg-[#14B8A6] text-[#042F2E] shadow-teal-900/40;
+}
+
+.dark .pulse-cta:hover {
+  @apply bg-[#0D9488] text-white;
+}
+
+/* Subtle dot for focus elements */
+.glowing-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: #0D9488;
+  display: inline-block;
+  opacity: 0.8;
+}
+
+.group:hover .glowing-dot {
+  opacity: 1;
+}

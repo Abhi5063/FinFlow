@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://finflow.netlify.app/sitemap.xml
