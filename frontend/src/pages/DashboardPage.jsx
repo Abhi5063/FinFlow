@@ -7,6 +7,8 @@ import TransactionModal from '../components/TransactionModal';
 import useCurrency from '../hooks/useCurrency';
 import useTheme from '../hooks/useTheme';
 import Spinner from '../components/Spinner';
+import EmptyState from '../components/EmptyState';
+import { IoWarning } from 'react-icons/io5';
 const SummaryCard = ({ title, value, loading }) => {
   const { currency } = useCurrency();
   const formattedValue = new Intl.NumberFormat('en-US', {
