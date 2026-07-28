@@ -56,11 +56,11 @@ if (process.env.NODE_ENV === 'production') {
   app.use(express.static(staticPath));
   
   // Handle undefined API routes
-  app.all('/api/*', (req, res) => {
+  app.all(/^\/api\/(.*)/, (req, res) => {
     res.status(404).json({ message: 'API route not found' });
   });
 
-  app.get('*', (req, res) => {
+  app.get(/(.*)/, (req, res) => {
     res.sendFile(path.resolve(staticPath, 'index.html'));
   });
 } else {
