@@ -51,9 +51,23 @@ app.use('/api/recurring', require('./routes/recurringTransactionRoutes'));
 // Serve static files from the uploads directory
 app.use('/uploads', express.static(path.join(__dirname, 'uploads')));
 
-app.get('/', (req, res) => {
-  res.send('API is Running');
-});
+if (process.env.NODE_ENV === 'production') {
+  const staticPath = path.join(__dirname, '../frontend/dist');
+  app.use(express.static(staticPath));
+  
+  // Handle undefined API routes
+  app.all('/api/*', (req, res) => {
+    res.status(404).json({ message: 'API route not found' });
+  });
+
+  app.get('*', (req, res) => {
+    res.sendFile(path.resolve(staticPath, 'index.html'));
+  });
+} else {
+  app.get('/', (req, res) => {
+    res.send('API is Running...');
+  });
+}
 
 const PORT = process.env.PORT || 5000;
 

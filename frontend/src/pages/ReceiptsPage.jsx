@@ -234,10 +234,7 @@ const ReceiptsPage = () => {
 							</div>
 
 							<img
-								src={`${import.meta.env.VITE_API_URL?.replace(
-									"/api",
-									""
-								)}${receiptResult.fileUrl}`}
+								src={`${import.meta.env.VITE_API_URL ? import.meta.env.VITE_API_URL.replace("/api", "") : (import.meta.env.DEV ? "http://localhost:5000" : "")}${receiptResult.fileUrl}`}
 								alt="Uploaded Receipt"
 								className="mt-4 rounded-sm max-w-full h-auto"
 							/>
