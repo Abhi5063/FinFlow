@@ -2,7 +2,7 @@
 A real-time personal finance tracking and budgeting system.
 
 ## Demo video
-[FinFlow_demovid.mp4](#)
+[Demo](https://finflow-cfzq.onrender.com)
 
 ## Steps to Run FinFlow
 Make sure you have Node.js and MongoDB installed.
