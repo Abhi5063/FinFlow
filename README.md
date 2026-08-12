@@ -1,8 +1,8 @@
 # FinFlow (formerly Finflow)
 A real-time personal finance tracking and budgeting system.
 
-## Demo video
-[Demo](https://finflow-cfzq.onrender.com)
+## Demo Link
+[Live Demo](https://finflow-cfzq.onrender.com)
 
 ## Steps to Run FinFlow
 Make sure you have Node.js and MongoDB installed.
